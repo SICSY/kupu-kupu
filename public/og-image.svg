@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#818cf8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#00030a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ogWingL" x1="430" y1="120" x2="600" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+    <linearGradient id="ogWingR" x1="770" y1="120" x2="600" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+    <linearGradient id="spectrum" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="20%" stop-color="#818cf8" />
+      <stop offset="40%" stop-color="#f472b6" />
+      <stop offset="60%" stop-color="#fb923c" />
+      <stop offset="80%" stop-color="#a3e635" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#00030a" />
+  <rect width="1200" height="630" fill="url(#aura)" />
+
+  <!-- Subtle architectural grid lines -->
+  <path d="M80 70H1120M80 560H1120" stroke="#ffffff" stroke-opacity="0.08" />
+  <path d="M80 70V560M1120 70V560" stroke="#ffffff" stroke-opacity="0.08" />
+
+  <!-- Custom Butterfly Emblem -->
+  <g transform="translate(0, -18)">
+    <path d="M594 268C554 166 472 122 436 154C406 180 444 276 534 298L594 290Z" fill="url(#ogWingL)" fill-opacity="0.88" />
+    <path d="M606 268C646 166 728 122 764 154C794 180 756 276 666 298L606 290Z" fill="url(#ogWingR)" fill-opacity="0.88" />
+    <path d="M594 298L528 314C474 336 468 402 506 416C544 430 580 378 594 318Z" fill="url(#ogWingL)" fill-opacity="0.58" />
+    <path d="M606 298L672 314C726 336 732 402 694 416C656 430 620 378 606 318Z" fill="url(#ogWingR)" fill-opacity="0.58" />
+    <path d="M600 198V386" stroke="#ecfeff" stroke-width="5" stroke-linecap="round" />
+    <path d="M596 210C580 172 556 152 534 144" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" />
+    <path d="M604 210C620 172 644 152 666 144" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Editorial Typography -->
+  <text x="600" y="468" text-anchor="middle" fill="#ecfeff" font-family="Georgia, serif" font-style="italic" font-size="62" letter-spacing="2">
+    Fantasy Lepidoptera
+  </text>
+  <text x="600" y="510" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="16" letter-spacing="6">
+    11-CHAPTER INTERACTIVE WEBGL · GLSL POSTFX · LENIS · GSAP
+  </text>
+
+  <!-- 11-Section Spectrum Bar -->
+  <rect x="120" y="558" width="960" height="3" fill="url(#spectrum)" />
+</svg>

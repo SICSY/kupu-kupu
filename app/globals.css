@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #000005;
+  --foreground: #ededed;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), 'Courier New', monospace;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.font-space { font-family: var(--font-space), sans-serif; }
+.font-syne { font-family: var(--font-syne), sans-serif; }
+.font-jetbrains { font-family: var(--font-jetbrains), monospace; }
+.font-editorial { font-family: var(--font-serif), Georgia, serif; }
+
+/* ── Scanline sweep ─────────────────────────── */
+@keyframes scanline {
+  0%   { top: 0%; }
+  100% { top: 100%; }
+}
+.animate-scanline {
+  animation: scanline 5s linear infinite;
+  position: fixed;
+}
+
+/* ── Coord label flicker ────────────────────── */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  48%       { opacity: 0.95; }
+  50%       { opacity: 0.6; }
+  52%       { opacity: 0.95; }
+}
+.animate-flicker {
+  animation: flicker 0.12s linear infinite;
+}
+
+/* ── Scan box pulse ─────────────────────────── */
+@keyframes scanpulse {
+  0%, 100% { opacity: 0.55; }
+  50%       { opacity: 1; }
+}
+.animate-scanpulse {
+  animation: scanpulse 1.2s ease-in-out infinite;
 }
